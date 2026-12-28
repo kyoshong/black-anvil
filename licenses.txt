@@ -1,8 +1,11 @@
 검은 모루 (Black Anvil): third-party licenses
 
-Font (reduced to the characters used in the game), under the SIL Open Font License 1.1:
+Fonts (reduced to the characters used in the game), under the SIL Open Font License 1.1:
 
 Hahmlet: Copyright 2020 The Hahmlet Project Authors (https://github.com/hyper-type/hahmlet)
+Kaisei Tokumin: Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)
+Noto Serif TC, Noto Serif SC: Copyright 2012 Google Inc. All Rights Reserved. (c) 2017-2024 Adobe (http://www.adobe.com/).
+Noto Serif Thai: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -98,11 +101,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ============================================================
 
-three.js
+three.js, fflate (https://github.com/101arrowz/fflate)
 
 The MIT License
 
 Copyright © 2010-2026 three.js authors
+Copyright (c) 2026 Arjun Barrett
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
