@@ -1,10 +1,10 @@
-검은 모루 (Black Anvil): third-party licenses
+뇌빼고검뽑기 (Black Anvil): third-party licenses
 
 Fonts (reduced to the characters used in the game), under the SIL Open Font License 1.1:
 
-Hahmlet: Copyright 2020 The Hahmlet Project Authors (https://github.com/hyper-type/hahmlet)
+Noto Serif KR, Noto Serif TC, Noto Serif SC: Copyright 2012 Google Inc. All Rights Reserved. (c) 2017-2024 Adobe (http://www.adobe.com/).
+Cinzel: Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
 Kaisei Tokumin: Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)
-Noto Serif TC, Noto Serif SC: Copyright 2012 Google Inc. All Rights Reserved. (c) 2017-2024 Adobe (http://www.adobe.com/).
 Noto Serif Thai: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
